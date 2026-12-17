@@ -11,6 +11,16 @@
       "source": "/instagram",
       "destination": "/",
       "permanent": false
+    },
+    {
+      "source": "/editions",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/sitting",
+      "destination": "/",
+      "permanent": false
     }
   ],
   "headers": [
