@@ -9,11 +9,11 @@
   --sukkos:#4e5b2a;--winter:#7e4e1e;--midwinter:#1b2633;--yeshiva:#5e584f;--pesach:#dcb47a;--shavuos:#3e5a52;
   --display:"Bodoni Moda","Bodoni 72",Didot,Georgia,serif;
   --text:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;
-  --g:20px;--bar:52px;--m:12px;--mf:15px;
+  --g:20px;--bar:60px;--m:12px;--mf:15px;
   --hair:rgba(30,27,24,.16);--hair2:rgba(30,27,24,.3);
   --ease:cubic-bezier(.2,0,0,1);--decel:cubic-bezier(.05,.7,.1,1);
 }
-@media (min-width:900px){:root{--g:48px;--bar:76px;--m:40px;--mf:50px}}
+@media (min-width:900px){:root{--g:48px;--bar:86px;--m:40px;--mf:50px}}
 
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:var(--mat);color:var(--ink);font-family:var(--text);-webkit-text-size-adjust:100%;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;font-optical-sizing:auto}
@@ -61,13 +61,15 @@ svg.lg{display:block;width:100%;height:auto;fill:currentColor}
 .bar{position:fixed;top:0;left:0;right:0;z-index:70;height:var(--bar);display:grid;grid-template-columns:1fr 150px 1fr;align-items:center;padding:0 var(--g);background:var(--mat);color:var(--ink)}
 .bar.over{background:transparent}
 html.menu-open .bar{background:var(--mat)}
-.bar .wm{display:block;width:150px}
+.bar .wm{display:flex;flex-direction:column;align-items:center;gap:5px;width:150px;color:inherit;text-decoration:none}
+.bar .tagl{font-family:var(--text);font-weight:500;font-size:8px;line-height:1;letter-spacing:.42em;text-transform:uppercase;padding-left:.42em;white-space:nowrap}
 .bar .l,.bar .r{display:flex;align-items:center;min-height:44px}
 .bar .r{justify-self:end}
 .bar .r[aria-current]{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
 @media (min-width:900px){
   .bar{grid-template-columns:1fr 280px 1fr}
-  .bar .wm{width:280px}
+  .bar .wm{width:280px;gap:8px}
+  .bar .tagl{font-size:11px}
 }
 
 /* Menu */
