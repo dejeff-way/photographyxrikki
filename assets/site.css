@@ -151,7 +151,7 @@ figure .cap{margin-top:8px}
 @media (min-width:900px){.ig{padding:56px var(--g)}.ig ul{grid-template-columns:repeat(6,1fr);gap:20px}.ig li:nth-child(n+4){display:block}.ig li a{padding:8px 8px 10px}}
 
 /* Footer */
-.foot{padding:32px var(--g) calc(28px + env(safe-area-inset-bottom));border-top:1px solid var(--hair);display:grid;gap:20px}
+.foot{padding:32px var(--g) 16px;border-top:1px solid var(--hair);display:grid;gap:20px}
 .foot .stk{width:150px;display:block}
 .foot li{font-size:14px;line-height:26px}
 @media (min-width:900px){
@@ -160,6 +160,11 @@ figure .cap{margin-top:8px}
   .foot ul{display:flex;justify-content:flex-end;gap:40px}
   .foot li{font-size:15px}
 }
+
+.credit{display:flex;justify-content:center;padding:0 var(--g) calc(18px + env(safe-area-inset-bottom))}
+.credit a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;color:var(--graphite);font-size:10px;text-decoration:none}
+@media (hover:hover){.credit a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}}
+@media (min-width:900px){.credit{justify-content:flex-end;padding-bottom:24px}}
 
 /* Section heads */
 .sh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px}
